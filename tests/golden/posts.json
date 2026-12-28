@@ -1,0 +1,4919 @@
+{
+ "source": "Winplaybox/Remotion@e6d70e27df40fb98cee6d5f266030c1a1c4d1bfc channels/channels.ts",
+ "channel": "indian-horror-tapes",
+ "voiceArgs": [
+  "--engine",
+  "auto",
+  "--engines",
+  "kokoro,gemini,edge",
+  "--kokoro-voice",
+  "hm_omega",
+  "--kokoro-speed",
+  "0.9",
+  "--gemini-voice",
+  "Charon",
+  "--gemini-style",
+  "Say this in Hindi like a late-night horror radio storyteller — low, slow, hushed, with tense pauses",
+  "--edge-voice",
+  "hi-IN-MadhurNeural",
+  "--edge-rate=-4%"
+ ],
+ "posts": [
+  {
+   "n": 1,
+   "date": "2026-11-18",
+   "slot": 0,
+   "publishAt": "2026-11-18T16:00:00.000Z",
+   "meta": {
+    "title": "Bhangarh Kila — suraj dhalte hi entry band kyun? 😨 | Tape #1 #shorts",
+    "description": "Bhangarh Kila — suraj dhalte hi entry band kyun? — ALWAR, RAJASTHAN\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: ASI notice at Bhangarh (no entry before sunrise / after sunset); local folklore of Ratnavati and the tantrik\n\n⏰ Kal raat 9:30 — TAPE #02: KULDHARA VILLAGE — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Bhangarh Fort of Rajasthan\" by BangDanC, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) — https://commons.wikimedia.org/wiki/File:Bhangarh_Fort_of_Rajasthan.jpg\n• \"Bhangarh The Ghost city-5\" by Vinod bhardwaj, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Bhangarh_The_Ghost_city-5.jpg\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "bhangarh fort",
+     "bhangarh",
+     "rajasthan",
+     "haunted fort",
+     "shorts"
+    ],
+    "caption": "Bhangarh Kila — suraj dhalte hi entry band kyun? 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "01",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "BHANGARH FORT · ALWAR, RAJASTHAN",
+      "fig": "REC 1/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "BHANGARH"
+         },
+         {
+          "text": "KILA",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "सूरज ढलने के बाद, इस किले के दरवाज़े बंद हो जाते हैं। और ये नियम सरकारी है।",
+      "caption": "Suraj dhalne ke baad is kile ke darwaaze band ho jaate hain. Aur ye niyam sarkari hai.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-bhangarh-1.jpg",
+        "credit": "BangDanC / CC0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "ALWAR, RAJASTHAN",
+      "fig": "REC 2/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "राजस्थान का भानगढ़ किला, सत्रहवीं सदी में बसा एक पूरा शहर। आज यहाँ सिर्फ़ खंडहर हैं, बाज़ार, मंदिर और महल।",
+      "caption": "Rajasthan ka Bhangarh kila, 17vi sadi mein basa ek poora shehar. Aaj yahan sirf khandhar hain: bazaar, mandir aur mahal.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-bhangarh-2.jpg",
+        "credit": "Vinod bhardwaj / CC BY-SA 3.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "लोक कथा कहती है, एक तांत्रिक ने राजकुमारी रत्नावती पर जादू करना चाहा। जादू उल्टा पड़ा, और मरते मरते उसने पूरे शहर को श्राप दे दिया।",
+      "caption": "Lok katha kehti hai, ek tantrik ne rajkumari Ratnavati par jaadu karna chaha. Jaadu ulta pada, aur marte marte usne poore shehar ko shraap de diya.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-bhangarh-1.jpg",
+        "credit": "BangDanC / CC0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "AAJ KA SACH",
+      "fig": "REC 4/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "AAJ KA SACH"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "AAJ KA SACH",
+         "items": [
+          "ASI KA BOARD",
+          "SHAAM KE BAAD NO ENTRY"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "सच ये है कि पुरातत्व विभाग का बोर्ड, सूर्यास्त के बाद और सूर्योदय से पहले यहाँ जाने से मना करता है।",
+      "caption": "Sach ye hai ki ASI ka board suryast ke baad aur suryoday se pehle yahan jaane se mana karta hai.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-bhangarh-2.jpg",
+        "credit": "Vinod bhardwaj / CC BY-SA 3.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #01",
+      "fig": "REC 5/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-bhangarh-1.jpg",
+        "credit": "BangDanC / CC0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #02: KULDHARA VILLAGE",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 01 · 06:58 PM"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "सूरज ढलने के बाद, इस किले के दरवाज़े बंद हो जाते हैं। और ये नियम सरकारी है।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "राजस्थान का भानगढ़ किला, सत्रहवीं सदी में बसा एक पूरा शहर। आज यहाँ सिर्फ़ खंडहर हैं, बाज़ार, मंदिर और महल।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "लोक कथा कहती है, एक तांत्रिक ने राजकुमारी रत्नावती पर जादू करना चाहा। जादू उल्टा पड़ा, और मरते मरते उसने पूरे शहर को श्राप दे दिया।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "सच ये है कि पुरातत्व विभाग का बोर्ड, सूर्यास्त के बाद और सूर्योदय से पहले यहाँ जाने से मना करता है।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "date": "2026-11-19",
+   "slot": 0,
+   "publishAt": "2026-11-19T16:00:00.000Z",
+   "meta": {
+    "title": "Kuldhara — ek raat mein khaali hua gaon 😨 | Tape #2 #shorts",
+    "description": "Kuldhara — ek raat mein khaali hua gaon — JAISALMER, RAJASTHAN\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: Rajasthan Tourism (Kuldhara, abandoned Paliwal village); local folklore of the curse\n\n⏰ Kal raat 9:30 — TAPE #03: DOW HILL — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Kuldhara 9\" by कृष्ण कान्त शर्मा, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Kuldhara_9.jpg\n• \"Kuldhara 4\" by कृष्ण कान्त शर्मा, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Kuldhara_4.jpg\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "kuldhara",
+     "jaisalmer",
+     "abandoned village",
+     "rajasthan",
+     "shorts"
+    ],
+    "caption": "Kuldhara — ek raat mein khaali hua gaon 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "02",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "KULDHARA VILLAGE · JAISALMER, RAJASTHAN",
+      "fig": "REC 1/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "KULDHARA:"
+         },
+         {
+          "text": "EK RAAT MEIN",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "एक पूरा गाँव, जो एक ही रात में ख़ाली हो गया। और फिर कभी कोई वापस नहीं बसा।",
+      "caption": "Ek poora gaon, jo ek hi raat mein khaali ho gaya. Aur phir kabhi koi wapas nahi basa.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-kuldhara-1.jpg",
+        "credit": "कृष्ण कान्त शर्मा / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "JAISALMER, RAJASTHAN",
+      "fig": "REC 2/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "जैसलमेर के पास कुलधरा, जहाँ कभी पालीवाल ब्राह्मण रहते थे। आज पत्थर के सैकड़ों घर, बिना छत के, ख़ामोश खड़े हैं।",
+      "caption": "Jaisalmer ke paas Kuldhara, jahan kabhi Paliwal Brahmin rehte the. Aaj patthar ke saikdon ghar, bina chhat ke, khamosh khade hain.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-kuldhara-2.jpg",
+        "credit": "कृष्ण कान्त शर्मा / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "कहानी कहती है, एक दीवान के ज़ुल्म से बचने के लिए, गाँव वाले रातों रात चले गए। जाते जाते श्राप दे गए, कि यहाँ अब कोई नहीं बस पाएगा।",
+      "caption": "Kahani kehti hai, ek diwan ke zulm se bachne ke liye gaon wale raaton raat chale gaye. Jaate jaate shraap de gaye ki yahan ab koi nahi bas paayega.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-kuldhara-1.jpg",
+        "credit": "कृष्ण कान्त शर्मा / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "AAJ",
+      "fig": "REC 4/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "AAJ"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "AAJ",
+         "items": [
+          "HERITAGE SITE",
+          "DIN MEIN TOURIST"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "आज कुलधरा एक संरक्षित धरोहर है। दिन में सैलानी आते हैं, पर गाँव आज भी वीरान है।",
+      "caption": "Aaj Kuldhara ek sanrakshit dharohar hai. Din mein sailani aate hain, par gaon aaj bhi veeran hai.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-kuldhara-2.jpg",
+        "credit": "कृष्ण कान्त शर्मा / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #02",
+      "fig": "REC 5/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-kuldhara-1.jpg",
+        "credit": "कृष्ण कान्त शर्मा / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #03: DOW HILL",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 02 · 11:40 PM"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "एक पूरा गाँव, जो एक ही रात में ख़ाली हो गया। और फिर कभी कोई वापस नहीं बसा।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "जैसलमेर के पास कुलधरा, जहाँ कभी पालीवाल ब्राह्मण रहते थे। आज पत्थर के सैकड़ों घर, बिना छत के, ख़ामोश खड़े हैं।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "कहानी कहती है, एक दीवान के ज़ुल्म से बचने के लिए, गाँव वाले रातों रात चले गए। जाते जाते श्राप दे गए, कि यहाँ अब कोई नहीं बस पाएगा।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "आज कुलधरा एक संरक्षित धरोहर है। दिन में सैलानी आते हैं, पर गाँव आज भी वीरान है।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "date": "2026-11-20",
+   "slot": 0,
+   "publishAt": "2026-11-20T16:00:00.000Z",
+   "meta": {
+    "title": "Dow Hill Kurseong — kohre wala jungle 😨 | Tape #3 #shorts",
+    "description": "Dow Hill Kurseong — kohre wala jungle — KURSEONG, WEST BENGAL\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: Dow Hill, Kurseong (Victoria Boys' School, est. 1879); local folklore\n\n⏰ Kal raat 9:30 — TAPE #04: SHANIWAR WADA — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Dow Hill School in Kurseong 01\" by Pinakpani, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Dow_Hill_School_in_Kurseong_01.jpg\n• \"Dow Hill School in Kurseong 04\" by Pinakpani, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Dow_Hill_School_in_Kurseong_04.jpg\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "dow hill",
+     "kurseong",
+     "darjeeling",
+     "haunted forest",
+     "shorts"
+    ],
+    "caption": "Dow Hill Kurseong — kohre wala jungle 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "03",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "DOW HILL · KURSEONG, WEST BENGAL",
+      "fig": "REC 1/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "DOW HILL"
+         },
+         {
+          "text": "KA JUNGLE",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "पहाड़ी जंगल, घना कोहरा, और एक लड़का, जो पीछे मुड़ते ही ग़ायब हो जाता है।",
+      "caption": "Pahadi jungle, ghana kohra, aur ek ladka jo peechhe mudte hi gaayab ho jaata hai.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-dowhill-1.jpg",
+        "credit": "Pinakpani / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "KURSEONG, WEST BENGAL",
+      "fig": "REC 2/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "दार्जिलिंग के पास कर्सियांग का डाउ हिल। देवदार के ऊँचे पेड़, और अंग्रेज़ों के ज़माने का एक पुराना स्कूल।",
+      "caption": "Darjeeling ke paas Kurseong ka Dow Hill. Devdar ke oonche ped, aur angrezon ke zamaane ka ek purana school.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-dowhill-2.jpg",
+        "credit": "Pinakpani / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "स्थानीय लोग कहते हैं, शाम को कोहरे में एक लड़का पेड़ों के बीच चलता दिखता है। जो उसके पीछे जाता है, उसे रास्ता नहीं मिलता।",
+      "caption": "Sthaniya log kehte hain, shaam ko kohre mein ek ladka pedon ke beech chalta dikhta hai. Jo uske peechhe jaata hai, use raasta nahi milta.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-dowhill-1.jpg",
+        "credit": "Pinakpani / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "SACH",
+      "fig": "REC 4/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "SACH",
+         "items": [
+          "GHANA KOHRA",
+          "RAASTA BHATAKNA AASAAN"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "सच ये है, कि यहाँ का कोहरा इतना घना होता है, कि दो क़दम आगे भी नहीं दिखता। रास्ता भटकना आसान है।",
+      "caption": "Sach ye hai ki yahan ka kohra itna ghana hota hai ki do kadam aage bhi nahi dikhta. Raasta bhatakna aasaan hai.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-dowhill-2.jpg",
+        "credit": "Pinakpani / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #03",
+      "fig": "REC 5/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-dowhill-1.jpg",
+        "credit": "Pinakpani / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #04: SHANIWAR WADA",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 03 · 05:12 PM"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "पहाड़ी जंगल, घना कोहरा, और एक लड़का, जो पीछे मुड़ते ही ग़ायब हो जाता है।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "दार्जिलिंग के पास कर्सियांग का डाउ हिल। देवदार के ऊँचे पेड़, और अंग्रेज़ों के ज़माने का एक पुराना स्कूल।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "स्थानीय लोग कहते हैं, शाम को कोहरे में एक लड़का पेड़ों के बीच चलता दिखता है। जो उसके पीछे जाता है, उसे रास्ता नहीं मिलता।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "सच ये है, कि यहाँ का कोहरा इतना घना होता है, कि दो क़दम आगे भी नहीं दिखता। रास्ता भटकना आसान है।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "date": "2026-11-21",
+   "slot": 0,
+   "publishAt": "2026-11-21T16:00:00.000Z",
+   "meta": {
+    "title": "Shaniwar Wada — poonam ki raat ki awaaz 😨 | Tape #4 #shorts",
+    "description": "Shaniwar Wada — poonam ki raat ki awaaz — PUNE, MAHARASHTRA\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: Shaniwar Wada (built 1732, fire 1828; Narayanrao Peshwa killed 1773); Pune folklore\n\n⏰ Kal raat 9:30 — TAPE #05: DUMAS BEACH — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Front view of Shaniwar Wada illuminated\" by DesiBoy101, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Front_view_of_Shaniwar_Wada_illuminated.jpg\n• \"Shaniwar Wada, Poone 13\" by Pragya Sharan, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Shaniwar_Wada,_Poone_13.jpg\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "shaniwar wada",
+     "pune",
+     "peshwa",
+     "maharashtra history",
+     "shorts"
+    ],
+    "caption": "Shaniwar Wada — poonam ki raat ki awaaz 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "04",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "SHANIWAR WADA · PUNE, MAHARASHTRA",
+      "fig": "REC 1/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SHANIWAR"
+         },
+         {
+          "text": "WADA",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "पूनम की रात, पुणे के एक महल से, एक आवाज़। काका, मुझे बचाओ।",
+      "caption": "Poonam ki raat, Pune ke ek mahal se, ek awaaz: Kaka, mujhe bachao.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-shaniwar-2.jpg",
+        "credit": "DesiBoy101 / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "PUNE, MAHARASHTRA",
+      "fig": "REC 2/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "शनिवार वाड़ा, पेशवाओं का महल, सत्रह सौ बत्तीस में बना। अठारह सौ अट्ठाईस की आग के बाद, आज सिर्फ़ दीवारें और दरवाज़े बचे हैं।",
+      "caption": "Shaniwar Wada, Peshwaon ka mahal, 1732 mein bana. 1828 ki aag ke baad aaj sirf deewarein aur darwaaze bache hain.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-shaniwar-1.jpg",
+        "credit": "Pragya Sharan / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "इतिहास में, सत्रह सौ तिहत्तर में किशोर पेशवा नारायणराव की यहीं हत्या हुई। लोक कथा कहती है, पूनम की रात आज भी उसकी पुकार सुनाई देती है।",
+      "caption": "Itihaas mein, 1773 mein kishor Peshwa Narayanrao ki yahin hatya hui. Lok katha kehti hai, poonam ki raat aaj bhi uski pukaar sunai deti hai.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-shaniwar-2.jpg",
+        "credit": "DesiBoy101 / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "AAJ",
+      "fig": "REC 4/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "AAJ"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "AAJ",
+         "items": [
+          "DIN MEIN KHULA",
+          "LIGHT & SOUND SHOW"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "आज ये संरक्षित स्मारक है। दिन में खुला रहता है, और शाम को यहाँ इतिहास का लाइट एंड साउंड शो होता है।",
+      "caption": "Aaj ye sanrakshit smarak hai. Din mein khula rehta hai, aur shaam ko yahan itihaas ka light and sound show hota hai.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-shaniwar-1.jpg",
+        "credit": "Pragya Sharan / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #04",
+      "fig": "REC 5/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-shaniwar-2.jpg",
+        "credit": "DesiBoy101 / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #05: DUMAS BEACH",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 04 · 12:00 AM"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "पूनम की रात, पुणे के एक महल से, एक आवाज़। काका, मुझे बचाओ।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "शनिवार वाड़ा, पेशवाओं का महल, सत्रह सौ बत्तीस में बना। अठारह सौ अट्ठाईस की आग के बाद, आज सिर्फ़ दीवारें और दरवाज़े बचे हैं।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "इतिहास में, सत्रह सौ तिहत्तर में किशोर पेशवा नारायणराव की यहीं हत्या हुई। लोक कथा कहती है, पूनम की रात आज भी उसकी पुकार सुनाई देती है।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "आज ये संरक्षित स्मारक है। दिन में खुला रहता है, और शाम को यहाँ इतिहास का लाइट एंड साउंड शो होता है।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "date": "2026-11-22",
+   "slot": 0,
+   "publishAt": "2026-11-22T16:00:00.000Z",
+   "meta": {
+    "title": "Dumas Beach Surat — kaali ret ka raaz 😨 | Tape #5 #shorts",
+    "description": "Dumas Beach Surat — kaali ret ka raaz — SURAT, GUJARAT\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: Dumas Beach, Surat (black sand); local folklore\n\n⏰ Kal raat 9:30 — TAPE #06: AGRASEN KI BAOLI — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Dumas beach Surat\" by बृहस्पति, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Dumas_beach_Surat.jpg\n• \"Rocks at Dummas Beach Surat 1\" by ideepakmathur, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Rocks_at_Dummas_Beach_Surat_1.jpg\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "dumas beach",
+     "surat",
+     "gujarat",
+     "black sand beach",
+     "shorts"
+    ],
+    "caption": "Dumas Beach Surat — kaali ret ka raaz 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "05",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "DUMAS BEACH · SURAT, GUJARAT",
+      "fig": "REC 1/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "DUMAS"
+         },
+         {
+          "text": "BEACH",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "काली रेत, तेज़ हवा, और रात को लहरों के बीच, फुसफुसाहटें।",
+      "caption": "Kaali ret, tez hawa, aur raat ko lehron ke beech fusfusahatein.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-dumas-1.jpg",
+        "credit": "बृहस्पति / CC BY-SA 3.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "SURAT, GUJARAT",
+      "fig": "REC 2/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "सूरत का डुमस बीच, अरब सागर के किनारे। यहाँ की रेत सुनहरी नहीं, काली है।",
+      "caption": "Surat ka Dumas beach, Arab Sagar ke kinare. Yahan ki ret sunehri nahi, kaali hai.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-dumas-2.jpg",
+        "credit": "ideepakmathur / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "लोग कहते हैं, रात को यहाँ अकेले टहलो, तो पीछे से कोई नाम लेकर पुकारता है। और कुत्ते, ख़ाली अँधेरे की तरफ़ भौंकते हैं।",
+      "caption": "Log kehte hain, raat ko yahan akele tehlo to peechhe se koi naam lekar pukaarta hai. Aur kutte khaali andhere ki taraf bhaunkte hain.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-dumas-1.jpg",
+        "credit": "बृहस्पति / CC BY-SA 3.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "SACH",
+      "fig": "REC 4/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "SACH",
+         "items": [
+          "KAALI RET",
+          "= KHANIJ / MITTI"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "रेत का काला रंग खनिज और मिट्टी से है, ये विज्ञान है। पर रात की हवा की आवाज़ें, आज भी लोगों को डराती हैं।",
+      "caption": "Ret ka kaala rang khanij aur mitti se hai, ye vigyaan hai. Par raat ki hawa ki aawazein aaj bhi logon ko daraati hain.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-dumas-2.jpg",
+        "credit": "ideepakmathur / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #05",
+      "fig": "REC 5/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-dumas-1.jpg",
+        "credit": "बृहस्पति / CC BY-SA 3.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #06: AGRASEN KI BAOLI",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 05 · 10:22 PM",
+    "style": "film-noir"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "काली रेत, तेज़ हवा, और रात को लहरों के बीच, फुसफुसाहटें।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "सूरत का डुमस बीच, अरब सागर के किनारे। यहाँ की रेत सुनहरी नहीं, काली है।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "लोग कहते हैं, रात को यहाँ अकेले टहलो, तो पीछे से कोई नाम लेकर पुकारता है। और कुत्ते, ख़ाली अँधेरे की तरफ़ भौंकते हैं।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "रेत का काला रंग खनिज और मिट्टी से है, ये विज्ञान है। पर रात की हवा की आवाज़ें, आज भी लोगों को डराती हैं।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "date": "2026-11-23",
+   "slot": 0,
+   "publishAt": "2026-11-23T16:00:00.000Z",
+   "meta": {
+    "title": "Agrasen ki Baoli — Delhi ki andheri seedhiyan 😨 | Tape #6 #shorts",
+    "description": "Agrasen ki Baoli — Delhi ki andheri seedhiyan — NEW DELHI\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: ASI protected monument, Agrasen ki Baoli (~103 steps); Delhi folklore\n\n⏰ Kal raat 9:30 — TAPE #07: BRIJ RAJ BHAWAN — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Agrasen ki Baoli, Delhi 2\" by Slyronit, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Agrasen_ki_Baoli,_Delhi_2.jpg\n• \"Ugrasen ki Baoli in Delhi 01\" by Indrajit Das, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Ugrasen_ki_Baoli_in_Delhi_01.jpg\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "agrasen ki baoli",
+     "delhi",
+     "stepwell",
+     "haunted delhi",
+     "shorts"
+    ],
+    "caption": "Agrasen ki Baoli — Delhi ki andheri seedhiyan 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "06",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "AGRASEN KI BAOLI · NEW DELHI",
+      "fig": "REC 1/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "AGRASEN KI"
+         },
+         {
+          "text": "BAOLI",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "दिल्ली के बीचों बीच, एक सौ से ज़्यादा सीढ़ियाँ, जो नीचे अँधेरे में उतरती हैं।",
+      "caption": "Delhi ke beechon beech, 100 se zyada seedhiyan, jo neeche andhere mein utarti hain.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-baoli-1.jpg",
+        "credit": "Slyronit / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "NEW DELHI",
+      "fig": "REC 2/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "कनॉट प्लेस के पास अग्रसेन की बावली, एक पुरानी सीढ़ीदार बावड़ी। ऊपर शहर का शोर, नीचे अजीब सन्नाटा।",
+      "caption": "Connaught Place ke paas Agrasen ki Baoli, ek purani seedhidaar baodi. Upar shehar ka shor, neeche ajeeb sannata.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-baoli-2.jpg",
+        "credit": "Indrajit Das / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "कहानी है, जितना नीचे उतरो, उतना ठंडा और भारी लगता है। और नीचे से, चमगादड़ों के अलावा, कुछ और आवाज़ें भी आती हैं।",
+      "caption": "Kahani hai, jitna neeche utro, utna thanda aur bhaari lagta hai. Aur neeche se, chamgaadadon ke alawa, kuch aur aawazein bhi aati hain.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-baoli-1.jpg",
+        "credit": "Slyronit / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "AAJ",
+      "fig": "REC 4/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "AAJ"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "AAJ",
+         "items": [
+          "ASI SMARAK",
+          "103 SEEDHIYAN"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "आज ये पुरातत्व विभाग का संरक्षित स्मारक है, और दिन में लोग यहाँ फ़ोटो खींचने आते हैं।",
+      "caption": "Aaj ye ASI ka sanrakshit smarak hai, aur din mein log yahan photo kheenchne aate hain.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-baoli-2.jpg",
+        "credit": "Indrajit Das / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #06",
+      "fig": "REC 5/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-baoli-1.jpg",
+        "credit": "Slyronit / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #07: BRIJ RAJ BHAWAN",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 06 · 07:05 PM",
+    "style": "candlelight"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "दिल्ली के बीचों बीच, एक सौ से ज़्यादा सीढ़ियाँ, जो नीचे अँधेरे में उतरती हैं।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "कनॉट प्लेस के पास अग्रसेन की बावली, एक पुरानी सीढ़ीदार बावड़ी। ऊपर शहर का शोर, नीचे अजीब सन्नाटा।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "कहानी है, जितना नीचे उतरो, उतना ठंडा और भारी लगता है। और नीचे से, चमगादड़ों के अलावा, कुछ और आवाज़ें भी आती हैं।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "आज ये पुरातत्व विभाग का संरक्षित स्मारक है, और दिन में लोग यहाँ फ़ोटो खींचने आते हैं।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "date": "2026-11-24",
+   "slot": 0,
+   "publishAt": "2026-11-24T16:00:00.000Z",
+   "meta": {
+    "title": "Brij Raj Bhawan Kota — Major Burton ki kahani 😨 | Tape #7 #shorts",
+    "description": "Brij Raj Bhawan Kota — Major Burton ki kahani — KOTA, RAJASTHAN\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: History of the 1857 uprising at Kota (Major Charles Burton); local folklore\n\n⏰ Kal raat 9:30 — TAPE #08: JATINGA — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Kotah Garh, City Palace, Kota, Rajasthan (1)\" by Shrikant Bansod, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Kotah_Garh,_City_Palace,_Kota,_Rajasthan_(1).jpg [representative image]\n• \"Garh Palace Kota - panoramio\" by Arastu Gupta, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:Garh_Palace_Kota_-_panoramio.jpg [representative image]\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "brij raj bhawan",
+     "kota",
+     "1857",
+     "rajasthan",
+     "shorts"
+    ],
+    "caption": "Brij Raj Bhawan Kota — Major Burton ki kahani 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "07",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "BRIJ RAJ BHAWAN · KOTA, RAJASTHAN",
+      "fig": "REC 1/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "BRIJ RAJ"
+         },
+         {
+          "text": "BHAWAN",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "एक अंग्रेज़ अफ़सर, जो मरने के बाद भी, पहरेदारों को सोने नहीं देता।",
+      "caption": "Ek angrez afsar, jo marne ke baad bhi pehredaaron ko sone nahi deta.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-brijraj-1.jpg",
+        "credit": "Shrikant Bansod / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "KOTA, RAJASTHAN",
+      "fig": "REC 2/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "कोटा का बृज राज भवन, उन्नीसवीं सदी की एक इमारत। अठारह सौ सत्तावन की क्रांति में, यहाँ मेजर बर्टन मारे गए थे।",
+      "caption": "Kota ka Brij Raj Bhawan, 19vi sadi ki ek imaarat. 1857 ki kranti mein yahan Major Burton maare gaye the.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-brijraj-2.jpg",
+        "credit": "Arastu Gupta / CC BY-SA 3.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "लोक कथा कहती है, आज भी रात को, गलियारों में एक साया चलता है। और अगर कोई पहरेदार ड्यूटी पर सो जाए, तो उसे थप्पड़ पड़ता है।",
+      "caption": "Lok katha kehti hai, aaj bhi raat ko galiyaaron mein ek saaya chalta hai. Aur agar koi pehredaar duty par so jaaye, to use thappad padta hai.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-brijraj-1.jpg",
+        "credit": "Shrikant Bansod / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "ITIHAAS",
+      "fig": "REC 4/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "ITIHAAS"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "ITIHAAS",
+         "items": [
+          "1857 KI KRANTI",
+          "MAJOR BURTON"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "इतिहास सच है, अठारह सौ सत्तावन में कोटा में मेजर बर्टन मारे गए थे। बाक़ी, लोगों की कहानी है।",
+      "caption": "Itihaas sach hai, 1857 mein Kota mein Major Burton maare gaye the. Baaki, logon ki kahani hai.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-brijraj-2.jpg",
+        "credit": "Arastu Gupta / CC BY-SA 3.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #07",
+      "fig": "REC 5/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-brijraj-1.jpg",
+        "credit": "Shrikant Bansod / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #08: JATINGA",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 07 · 02:15 AM",
+    "style": "thermal-cam"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "एक अंग्रेज़ अफ़सर, जो मरने के बाद भी, पहरेदारों को सोने नहीं देता।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "कोटा का बृज राज भवन, उन्नीसवीं सदी की एक इमारत। अठारह सौ सत्तावन की क्रांति में, यहाँ मेजर बर्टन मारे गए थे।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "लोक कथा कहती है, आज भी रात को, गलियारों में एक साया चलता है। और अगर कोई पहरेदार ड्यूटी पर सो जाए, तो उसे थप्पड़ पड़ता है।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "इतिहास सच है, अठारह सौ सत्तावन में कोटा में मेजर बर्टन मारे गए थे। बाक़ी, लोगों की कहानी है।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "date": "2026-11-25",
+   "slot": 0,
+   "publishAt": "2026-11-25T16:00:00.000Z",
+   "meta": {
+    "title": "Jatinga Assam — panchhiyon ka rahasya 😨 | Tape #8 #shorts",
+    "description": "Jatinga Assam — panchhiyon ka rahasya — DIMA HASAO, ASSAM\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: Jatinga bird phenomenon (Assam Forest Dept; studies on fog, wind and lights); folklore\n\n⏰ Kal raat 9:30 — TAPE #09: MUKESH MILLS — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Overhead view of Jatinga village, Assam\" by GeoEvan (www.polgeonow.com), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Overhead_view_of_Jatinga_village,_Assam.jpg\n• \"Houses in Jatinga village\" by GeoEvan (www.polgeonow.com), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Houses_in_Jatinga_village.jpg\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "jatinga",
+     "assam",
+     "bird mystery",
+     "northeast india",
+     "shorts"
+    ],
+    "caption": "Jatinga Assam — panchhiyon ka rahasya 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "08",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "JATINGA · DIMA HASAO, ASSAM",
+      "fig": "REC 1/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "JATINGA:"
+         },
+         {
+          "text": "PANCHHI KYUN?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "असम का एक गाँव, जहाँ कुछ रातों को, पंछी आसमान से रोशनी की तरफ़ गिरने लगते हैं।",
+      "caption": "Assam ka ek gaon, jahan kuch raaton ko panchhi aasmaan se roshni ki taraf girne lagte hain.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-jatinga-1.jpg",
+        "credit": "GeoEvan (www.polgeonow.com) / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "DIMA HASAO, ASSAM",
+      "fig": "REC 2/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "असम की पहाड़ियों में जतिंगा। अगस्त से अक्टूबर की कुछ अँधेरी, कोहरे वाली रातों में, ये अजीब घटना होती है।",
+      "caption": "Assam ki pahadiyon mein Jatinga. August se October ki kuch andheri, kohre wali raaton mein ye ajeeb ghatna hoti hai.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-jatinga-2.jpg",
+        "credit": "GeoEvan (www.polgeonow.com) / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "पुराने लोग इसे बुरी आत्माओं का काम मानते थे। कहते थे, आसमान से श्राप उतरता है।",
+      "caption": "Purane log ise buri aatmaon ka kaam maante the. Kehte the, aasmaan se shraap utarta hai.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-jatinga-1.jpg",
+        "credit": "GeoEvan (www.polgeonow.com) / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "VIGYAAN",
+      "fig": "REC 4/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "VIGYAAN"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "VIGYAAN",
+         "items": [
+          "KOHRA + TEZ HAWA",
+          "ROSHNI SE BHATKE"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "वैज्ञानिक मानते हैं, कोहरे और तेज़ हवा में पंछी रास्ता भटककर, गाँव की रोशनी की तरफ़ आ जाते हैं। अब लोग इन्हें बचाने की मुहिम भी चलाते हैं।",
+      "caption": "Vaigyanik maante hain, kohre aur tez hawa mein panchhi raasta bhatak kar gaon ki roshni ki taraf aa jaate hain. Ab log inhe bachaane ki muhim bhi chalaate hain.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-jatinga-2.jpg",
+        "credit": "GeoEvan (www.polgeonow.com) / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #08",
+      "fig": "REC 5/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-jatinga-1.jpg",
+        "credit": "GeoEvan (www.polgeonow.com) / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": false
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #09: MUKESH MILLS",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 08 · 08:30 PM",
+    "style": "night-vision"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "असम का एक गाँव, जहाँ कुछ रातों को, पंछी आसमान से रोशनी की तरफ़ गिरने लगते हैं।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "असम की पहाड़ियों में जतिंगा। अगस्त से अक्टूबर की कुछ अँधेरी, कोहरे वाली रातों में, ये अजीब घटना होती है।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "पुराने लोग इसे बुरी आत्माओं का काम मानते थे। कहते थे, आसमान से श्राप उतरता है।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "वैज्ञानिक मानते हैं, कोहरे और तेज़ हवा में पंछी रास्ता भटककर, गाँव की रोशनी की तरफ़ आ जाते हैं। अब लोग इन्हें बचाने की मुहिम भी चलाते हैं।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "date": "2026-11-26",
+   "slot": 0,
+   "publishAt": "2026-11-26T16:00:00.000Z",
+   "meta": {
+    "title": "Mukesh Mills Mumbai — raat ki shift ka darr 😨 | Tape #9 #shorts",
+    "description": "Mukesh Mills Mumbai — raat ki shift ka darr — COLABA, MUMBAI\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: Mukesh Mills, Colaba (built c. 1870, fire 1982); film-industry folklore\n\n⏰ Kal raat 9:30 — TAPE #10: SANJAY VAN — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Cotton green mill mumbai\" by unknown author, Public domain — https://commons.wikimedia.org/wiki/File:Cotton_green_mill_mumbai.jpg [representative image]\n• \"Devidas Mansion Colaba Mumbai Jul25 A7CR 05952\" by Timothy A. Gonsalves, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Devidas_Mansion_Colaba_Mumbai_Jul25_A7CR_05952.jpg [representative image]\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "mukesh mills",
+     "mumbai",
+     "colaba",
+     "abandoned mill",
+     "shorts"
+    ],
+    "caption": "Mukesh Mills Mumbai — raat ki shift ka darr 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "09",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "MUKESH MILLS · COLABA, MUMBAI",
+      "fig": "REC 1/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "MUKESH"
+         },
+         {
+          "text": "MILLS",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "समंदर किनारे एक जली हुई मिल। दिन में यहाँ फ़िल्में शूट होती हैं, रात को कोई नहीं रुकता।",
+      "caption": "Samandar kinare ek jali hui mill. Din mein yahan filmein shoot hoti hain, raat ko koi nahi rukta.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-mukesh-1.jpg",
+        "credit": "unknown author / Public domain / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "COLABA, MUMBAI",
+      "fig": "REC 2/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "मुंबई के कोलाबा में मुकेश मिल्स, अठारह सौ सत्तर के आसपास बनी। उन्नीस सौ बयासी की आग के बाद, ये खंडहर बन गई।",
+      "caption": "Mumbai ke Colaba mein Mukesh Mills, 1870 ke aaspaas bani. 1982 ki aag ke baad ye khandhar ban gayi.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-mukesh-2.jpg",
+        "credit": "Timothy A. Gonsalves / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "फ़िल्म वालों के बीच कहानी है, कि रात की शिफ़्ट में, ख़ाली हॉल से किसी के चलने की आवाज़ आती है। इसलिए शूटिंग शाम से पहले ख़त्म।",
+      "caption": "Film walon ke beech kahani hai ki raat ki shift mein khaali hall se kisi ke chalne ki awaaz aati hai. Isliye shooting shaam se pehle khatam.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-mukesh-1.jpg",
+        "credit": "unknown author / Public domain / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "AAJ",
+      "fig": "REC 4/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "AAJ"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "AAJ",
+         "items": [
+          "PRIVATE PROPERTY",
+          "BINA IJAZAT NO ENTRY"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "आज ये प्राइवेट प्रॉपर्टी है। यहाँ बिना इजाज़त जाना मना है।",
+      "caption": "Aaj ye private property hai. Yahan bina ijazat jaana mana hai.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-mukesh-2.jpg",
+        "credit": "Timothy A. Gonsalves / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #09",
+      "fig": "REC 5/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-mukesh-1.jpg",
+        "credit": "unknown author / Public domain / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #10: SANJAY VAN",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 09 · 01:05 AM",
+    "style": "candlelight"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "समंदर किनारे एक जली हुई मिल। दिन में यहाँ फ़िल्में शूट होती हैं, रात को कोई नहीं रुकता।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "मुंबई के कोलाबा में मुकेश मिल्स, अठारह सौ सत्तर के आसपास बनी। उन्नीस सौ बयासी की आग के बाद, ये खंडहर बन गई।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "फ़िल्म वालों के बीच कहानी है, कि रात की शिफ़्ट में, ख़ाली हॉल से किसी के चलने की आवाज़ आती है। इसलिए शूटिंग शाम से पहले ख़त्म।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "आज ये प्राइवेट प्रॉपर्टी है। यहाँ बिना इजाज़त जाना मना है।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "date": "2026-11-27",
+   "slot": 0,
+   "publishAt": "2026-11-27T16:00:00.000Z",
+   "meta": {
+    "title": "Sanjay Van Delhi — kohre wala jungle 😨 | Tape #10 #shorts",
+    "description": "Sanjay Van Delhi — kohre wala jungle — MEHRAULI, DELHI\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: Sanjay Van, Mehrauli (DDA city forest); Delhi folklore\n\n⏰ Kal raat 9:30 — TAPE #11: DELHI CANTT ROAD — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Malcha forest, New Delhi 11\" by Pinakpani, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Malcha_forest,_New_Delhi_11.jpg [representative image]\n• \"Malcha forest, New Delhi 03\" by Pinakpani, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Malcha_forest,_New_Delhi_03.jpg [representative image]\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "sanjay van",
+     "delhi",
+     "mehrauli",
+     "haunted delhi",
+     "shorts"
+    ],
+    "caption": "Sanjay Van Delhi — kohre wala jungle 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "10",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "SANJAY VAN · MEHRAULI, DELHI",
+      "fig": "REC 1/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SANJAY VAN"
+         },
+         {
+          "text": "KI RAAT",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "दिल्ली के बीच एक जंगल, जहाँ रात को, सफ़ेद कपड़ों में एक औरत दिखने की बात कही जाती है।",
+      "caption": "Delhi ke beech ek jungle, jahan raat ko safed kapdon mein ek aurat dikhne ki baat kahi jaati hai.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-sanjayvan-1.jpg",
+        "credit": "Pinakpani / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "MEHRAULI, DELHI",
+      "fig": "REC 2/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "महरौली का संजय वन, सैकड़ों एकड़ का जंगल। अंदर पुरानी कब्रें और सूफ़ी दरगाहें भी हैं।",
+      "caption": "Mehrauli ka Sanjay Van, saikdon acre ka jungle. Andar purani kabrein aur Sufi dargahein bhi hain.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-sanjayvan-2.jpg",
+        "credit": "Pinakpani / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "सुबह टहलने वाले कहते हैं, कोहरे में कोई पेड़ों के बीच खड़ा दिखता है। पास जाओ, तो वहाँ कोई नहीं होता।",
+      "caption": "Subah tehelne wale kehte hain, kohre mein koi pedon ke beech khada dikhta hai. Paas jao, to wahan koi nahi hota.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-sanjayvan-1.jpg",
+        "credit": "Pinakpani / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "AAJ",
+      "fig": "REC 4/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "AAJ"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "AAJ",
+         "items": [
+          "CITY FOREST",
+          "SUBAH WALKERS"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "आज ये दिल्ली का एक शहरी जंगल है, जहाँ सुबह सैकड़ों लोग टहलते हैं।",
+      "caption": "Aaj ye Delhi ka ek shehri jungle hai, jahan subah saikdon log tehelte hain.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-sanjayvan-2.jpg",
+        "credit": "Pinakpani / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #10",
+      "fig": "REC 5/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-sanjayvan-1.jpg",
+        "credit": "Pinakpani / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #11: DELHI CANTT ROAD",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 10 · 11:11 PM",
+    "style": "thermal-cam"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "दिल्ली के बीच एक जंगल, जहाँ रात को, सफ़ेद कपड़ों में एक औरत दिखने की बात कही जाती है।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "महरौली का संजय वन, सैकड़ों एकड़ का जंगल। अंदर पुरानी कब्रें और सूफ़ी दरगाहें भी हैं।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "सुबह टहलने वाले कहते हैं, कोहरे में कोई पेड़ों के बीच खड़ा दिखता है। पास जाओ, तो वहाँ कोई नहीं होता।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "आज ये दिल्ली का एक शहरी जंगल है, जहाँ सुबह सैकड़ों लोग टहलते हैं।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "date": "2026-11-28",
+   "slot": 0,
+   "publishAt": "2026-11-28T16:00:00.000Z",
+   "meta": {
+    "title": "Delhi Cantt — raat 3 baje lift maangti aurat 😨 | Tape #11 #shorts",
+    "description": "Delhi Cantt — raat 3 baje lift maangti aurat — NEW DELHI\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: Delhi urban legend (no evidence; told for entertainment)\n\n⏰ Kal raat 9:30 — TAPE #12: D'SOUZA CHAWL — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Roads and building in night in Hyderabad, India 27\" by Pinakpani, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Roads_and_building_in_night_in_Hyderabad,_India_27.jpg [representative image]\n• \"Malcha forest, New Delhi 05\" by Pinakpani, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Malcha_forest,_New_Delhi_05.jpg [representative image]\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "delhi cantt",
+     "urban legend",
+     "lift",
+     "haunted road",
+     "shorts"
+    ],
+    "caption": "Delhi Cantt — raat 3 baje lift maangti aurat 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "11",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "DELHI CANTT ROAD · NEW DELHI",
+      "fig": "REC 1/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "DELHI CANTT"
+         },
+         {
+          "text": "KI LIFT",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "रात तीन बजे, सुनसान सड़क, और सफ़ेद साड़ी में एक औरत, लिफ़्ट माँगती हुई।",
+      "caption": "Raat teen baje, sunsaan sadak, aur safed saadi mein ek aurat, lift maangti hui.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-cantt-2.jpg",
+        "credit": "Pinakpani / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "NEW DELHI",
+      "fig": "REC 2/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "दिल्ली कैंटोनमेंट की चौड़ी, पेड़ों से घिरी सड़कें। रात को यहाँ बहुत कम गाड़ियाँ चलती हैं।",
+      "caption": "Delhi Cantonment ki chaudi, pedon se ghiri sadkein. Raat ko yahan bahut kam gaadiyan chalti hain.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-cantt-1.jpg",
+        "credit": "Pinakpani / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "शहरी कहानी कहती है, जो रुकता नहीं, उसकी गाड़ी के साथ साथ, वो औरत उतनी ही तेज़ भागती है। और शीशे में, पीछे बैठी दिखती है।",
+      "caption": "Shehri kahani kehti hai, jo rukta nahi, uski gaadi ke saath saath woh aurat utni hi tez bhaagti hai. Aur sheeshe mein peechhe baithi dikhti hai.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-cantt-2.jpg",
+        "credit": "Pinakpani / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "SACH YA?",
+      "fig": "REC 4/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA?"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "SACH YA?",
+         "items": [
+          "URBAN LEGEND",
+          "KOI PROOF NAHI"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "ये एक मशहूर शहरी कहानी है, जिसका कोई सबूत नहीं मिला। पर रात को ड्राइवर आज भी रुकते नहीं।",
+      "caption": "Ye ek mashhoor shehri kahani hai, jiska koi saboot nahi mila. Par raat ko driver aaj bhi rukte nahi.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-cantt-1.jpg",
+        "credit": "Pinakpani / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #11",
+      "fig": "REC 5/5",
+      "sky": [
+       "#07090C",
+       "#1C2420"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-cantt-2.jpg",
+        "credit": "Pinakpani / CC BY 4.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #12: D'SOUZA CHAWL",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 11 · 03:03 AM",
+    "style": "night-vision"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "रात तीन बजे, सुनसान सड़क, और सफ़ेद साड़ी में एक औरत, लिफ़्ट माँगती हुई।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "दिल्ली कैंटोनमेंट की चौड़ी, पेड़ों से घिरी सड़कें। रात को यहाँ बहुत कम गाड़ियाँ चलती हैं।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "शहरी कहानी कहती है, जो रुकता नहीं, उसकी गाड़ी के साथ साथ, वो औरत उतनी ही तेज़ भागती है। और शीशे में, पीछे बैठी दिखती है।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "ये एक मशहूर शहरी कहानी है, जिसका कोई सबूत नहीं मिला। पर रात को ड्राइवर आज भी रुकते नहीं।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "date": "2026-11-29",
+   "slot": 0,
+   "publishAt": "2026-11-29T16:00:00.000Z",
+   "meta": {
+    "title": "D'Souza Chawl Mahim — kuein ki kahani 😨 | Tape #12 #shorts",
+    "description": "D'Souza Chawl Mahim — kuein ki kahani — MAHIM, MUMBAI\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: Mumbai folklore (D'Souza Chawl, Mahim)\n\n⏰ Kal raat 9:30 — TAPE #13: LAMBI DEHAR MINES — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Chawl - Mumbai 2006\" by Abhinav Saxena, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Chawl_-_Mumbai_2006.jpg [representative image]\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "dsouza chawl",
+     "mahim",
+     "mumbai",
+     "mumbai horror",
+     "shorts"
+    ],
+    "caption": "D'Souza Chawl Mahim — kuein ki kahani 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "12",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "D'SOUZA CHAWL · MAHIM, MUMBAI",
+      "fig": "REC 1/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "D'SOUZA"
+         },
+         {
+          "text": "CHAWL",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "मुंबई की एक चाल, और उसके आँगन का कुआँ। लोग कहते हैं, रात को वहाँ कोई खड़ा रहता है।",
+      "caption": "Mumbai ki ek chawl, aur uske aangan ka kuaan. Log kehte hain, raat ko wahan koi khada rehta hai.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-chawl-2.jpg",
+        "credit": "Abhinav Saxena / CC BY-SA 2.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "MAHIM, MUMBAI",
+      "fig": "REC 2/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "माहिम की डिसूज़ा चाल, एक पुरानी रिहायशी चाल। बीच में एक पुराना कुआँ।",
+      "caption": "Mahim ki D'Souza chawl, ek purani rihaayshi chawl. Beech mein ek purana kuaan.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-chawl-2.jpg",
+        "credit": "Abhinav Saxena / CC BY-SA 2.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "कहानी है, बरसों पहले, पानी भरते हुए एक औरत कुएँ में गिर गई। तब से रात को, कुएँ के पास एक साया दिखने की बातें होती हैं। पर वो किसी को परेशान नहीं करता।",
+      "caption": "Kahani hai, barson pehle paani bharte hue ek aurat kuein mein gir gayi. Tab se raat ko kuein ke paas ek saaya dikhne ki baatein hoti hain. Par woh kisi ko pareshaan nahi karta.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-chawl-2.jpg",
+        "credit": "Abhinav Saxena / CC BY-SA 2.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "AAJ",
+      "fig": "REC 4/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "AAJ"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "AAJ",
+         "items": [
+          "LOG RAHTE HAIN",
+          "IZZAT SE BAAT KAREIN"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "यहाँ आज भी परिवार रहते हैं। इसलिए ये सिर्फ़ एक कहानी है, किसी के घर में घुसने की वजह नहीं।",
+      "caption": "Yahan aaj bhi parivaar rehte hain. Isliye ye sirf ek kahani hai, kisi ke ghar mein ghusne ki wajah nahi.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-chawl-2.jpg",
+        "credit": "Abhinav Saxena / CC BY-SA 2.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #12",
+      "fig": "REC 5/5",
+      "sky": [
+       "#0B0710",
+       "#2A1A22"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-chawl-2.jpg",
+        "credit": "Abhinav Saxena / CC BY-SA 2.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #13: LAMBI DEHAR MINES",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 12 · 09:45 PM",
+    "style": "film-noir"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "मुंबई की एक चाल, और उसके आँगन का कुआँ। लोग कहते हैं, रात को वहाँ कोई खड़ा रहता है।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "माहिम की डिसूज़ा चाल, एक पुरानी रिहायशी चाल। बीच में एक पुराना कुआँ।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "कहानी है, बरसों पहले, पानी भरते हुए एक औरत कुएँ में गिर गई। तब से रात को, कुएँ के पास एक साया दिखने की बातें होती हैं। पर वो किसी को परेशान नहीं करता।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "यहाँ आज भी परिवार रहते हैं। इसलिए ये सिर्फ़ एक कहानी है, किसी के घर में घुसने की वजह नहीं।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "date": "2026-11-30",
+   "slot": 0,
+   "publishAt": "2026-11-30T16:00:00.000Z",
+   "meta": {
+    "title": "Lambi Dehar Mines Mussoorie — band khaanon ki kahani 😨 | Tape #13 #shorts",
+    "description": "Lambi Dehar Mines Mussoorie — band khaanon ki kahani — MUSSOORIE, UTTARAKHAND\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: Lambi Dehar limestone mines, Mussoorie (closed); local folklore\n\n⏰ Kal raat 9:30 — TAPE #14: EK KAHANI — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Massorie night vision\" by Manishlm19, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Massorie_night_vision.jpg [representative image]\n• \"Forest - Mussorie - panoramio\" by Vinko Rajic, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Forest_-_Mussorie_-_panoramio.jpg [representative image]\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "lambi dehar mines",
+     "mussoorie",
+     "uttarakhand",
+     "abandoned mines",
+     "shorts"
+    ],
+    "caption": "Lambi Dehar Mines Mussoorie — band khaanon ki kahani 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "13",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "LAMBI DEHAR MINES · MUSSOORIE, UTTARAKHAND",
+      "fig": "REC 1/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LAMBI DEHAR"
+         },
+         {
+          "text": "KI KHAANEIN",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "मसूरी की ख़ूबसूरत पहाड़ियों में, बंद पड़ी चूना पत्थर की खदानें।",
+      "caption": "Mussoorie ki khoobsurat pahadiyon mein, band padi choona patthar ki khaanein.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-lambidehar-2.jpg",
+        "credit": "Manishlm19 / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "MUSSOORIE, UTTARAKHAND",
+      "fig": "REC 2/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "लंबी देहार की खदानें, जो कई साल पहले बंद हो गईं। अब यहाँ टूटी दीवारें और ख़ाली रास्ते हैं।",
+      "caption": "Lambi Dehar ki khaanein, jo kai saal pehle band ho gayin. Ab yahan tooti deewarein aur khaali raaste hain.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-lambidehar-1.jpg",
+        "credit": "Vinko Rajic / CC BY 3.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "कहा जाता है, खदानों में काम करने वाले मज़दूरों की सेहत ख़राब हुई, और कई लोगों की जान गई। लोग कहते हैं, शाम को हवा में खाँसने की आवाज़ें आती हैं।",
+      "caption": "Kaha jaata hai, khaanon mein kaam karne wale mazdooron ki sehat kharaab hui, aur kai logon ki jaan gayi. Log kehte hain, shaam ko hawa mein khaansne ki aawazein aati hain.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-lambidehar-2.jpg",
+        "credit": "Manishlm19 / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "SABAK",
+      "fig": "REC 4/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SABAK"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "SABAK",
+         "items": [
+          "MAZDOOR KI SEHAT",
+          "SABSE ZAROORI"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "डर से बड़ा सबक ये है, कि खदानों में काम करने वालों की सुरक्षा और सेहत, सबसे ज़रूरी है।",
+      "caption": "Darr se bada sabak ye hai ki khaanon mein kaam karne walon ki suraksha aur sehat sabse zaroori hai.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-lambidehar-1.jpg",
+        "credit": "Vinko Rajic / CC BY 3.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #13",
+      "fig": "REC 5/5",
+      "sky": [
+       "#06070E",
+       "#1A1626"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-lambidehar-2.jpg",
+        "credit": "Manishlm19 / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — TAPE #14: EK KAHANI",
+     "voiceCta": "कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 13 · 06:20 PM",
+    "style": "candlelight"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "मसूरी की ख़ूबसूरत पहाड़ियों में, बंद पड़ी चूना पत्थर की खदानें।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "लंबी देहार की खदानें, जो कई साल पहले बंद हो गईं। अब यहाँ टूटी दीवारें और ख़ाली रास्ते हैं।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "कहा जाता है, खदानों में काम करने वाले मज़दूरों की सेहत ख़राब हुई, और कई लोगों की जान गई। लोग कहते हैं, शाम को हवा में खाँसने की आवाज़ें आती हैं।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "डर से बड़ा सबक ये है, कि खदानों में काम करने वालों की सुरक्षा और सेहत, सबसे ज़रूरी है।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, अगली टेप। और भी डरावनी। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "date": "2026-12-01",
+   "slot": 0,
+   "publishAt": "2026-12-01T16:00:00.000Z",
+   "meta": {
+    "title": "Highway ka band dhaba — raat 2 baje ki kahani 😨 | Tape #14 #shorts",
+    "description": "Highway ka band dhaba — raat 2 baje ki kahani — HIGHWAY · KAHANI\nSach ya afwaah? A ya B comment karo 👇\n\n⚠️ Ye lok-kathayein aur kisse hain, entertainment ke liye. Kisi bhi jagah par raat ko, bina ijazat ya akele na jaayein.\nSource / context: Fiction / trucker folklore, told for entertainment\n\n⏰ Kal raat 9:30 — NAYI TAPE — subscribe @IndianHorrorTapes 🔔\n\n📷 Photos (Wikimedia Commons):\n• \"Endless road AD\" by Aryadip Dey13, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:Endless_road_AD.jpg [representative image]\n• \"Ladakh road night shop\" by Ville Hyvönen, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) — https://commons.wikimedia.org/wiki/File:Ladakh_road_night_shop.jpg [representative image]\n#IndianHorror #HorrorStories #HauntedIndia #Bhoot #HindiHorror #shorts",
+    "tags": [
+     "indian horror",
+     "horror story hindi",
+     "haunted places in india",
+     "bhoot",
+     "real horror",
+     "highway horror",
+     "dhaba",
+     "truck driver story",
+     "hindi horror story",
+     "shorts"
+    ],
+    "caption": "Highway ka band dhaba — raat 2 baje ki kahani 😨\nSach ya afwaah? Comment karo 👇\nYouTube pe roz nayi tape 👉 @IndianHorrorTapes\n#indianhorror #haunted #bhoot #reels",
+    "language": "hi",
+    "categoryId": "24"
+   },
+   "props": {
+    "music": "sfx/music_horror.mp3",
+    "brand": "INDIAN HORROR TAPES",
+    "handle": "@IndianHorrorTapes",
+    "tag": "TAPE · #",
+    "tagAccent": "14",
+    "showCaptions": true,
+    "palette": {
+     "paper": "#ECE6D8",
+     "ink": "#0C0A10",
+     "accent": "#FF3B2F",
+     "accent2": "#F2D16B",
+     "accent3": "#9ED8F5"
+    },
+    "transitionFrames": 6,
+    "scenes": [
+     {
+      "id": "cold-open",
+      "seconds": 6,
+      "location": "EK KAHANI · HIGHWAY · KAHANI",
+      "fig": "REC 1/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "HIGHWAY KA"
+         },
+         {
+          "text": "BAND DHABA",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "ये एक कहानी है। हाईवे, रात दो बजे, और एक ढाबा, जो दिन में कभी दिखता ही नहीं।",
+      "caption": "Ye ek kahani hai. Highway, raat do baje, aur ek dhaba jo din mein kabhi dikhta hi nahi.",
+      "camera": "push",
+      "sfx": [
+       "wind"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-highway-1.jpg",
+        "credit": "Aryadip Dey13 / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "place",
+      "seconds": 8,
+      "location": "HIGHWAY · KAHANI",
+      "fig": "REC 2/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "YE JAGAH"
+         },
+         {
+          "text": "ASLI HAI",
+          "tone": "accent2"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "ट्रक ड्राइवरों के बीच ये कहानी चलती है। लंबे सफ़र में, थकान और नींद के बीच, सड़क किनारे एक जलता हुआ बोर्ड।",
+      "caption": "Truck driveron ke beech ye kahani chalti hai. Lambe safar mein, thakaan aur neend ke beech, sadak kinare ek jalta hua board.",
+      "camera": "panLeft",
+      "sfx": [
+       "creak"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-highway-2.jpg",
+        "credit": "Ville Hyvönen / CC BY-SA 2.0 / Wikimedia Commons",
+        "focus": [
+         0.5,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "legend",
+      "seconds": 9.5,
+      "location": "LOK KATHA",
+      "fig": "REC 3/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "LOG KEHTE"
+         },
+         {
+          "text": "HAIN...",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "rain",
+      "narration": "कहानी में, ड्राइवर रुकता है, गरम चाय पीता है। सुबह लौटकर देखता है, तो वहाँ सिर्फ़ टूटी दीवारें हैं, और बीस साल पुराना एक बोर्ड।",
+      "caption": "Kahani mein, driver rukta hai, garam chai peeta hai. Subah laut kar dekhta hai, to wahan sirf tooti deewarein hain, aur bees saal purana ek board.",
+      "camera": "push",
+      "sfx": [
+       "heartbeat",
+       "stinger"
+      ],
+      "photos": [
+       {
+        "src": "commons/horror-highway-1.jpg",
+        "credit": "Aryadip Dey13 / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.35,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.12
+     },
+     {
+      "id": "today",
+      "seconds": 7.5,
+      "location": "ASLI SABAK",
+      "fig": "REC 4/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "ASLI SABAK"
+         }
+        ]
+       }
+      ],
+      "layers": [
+       {
+        "kind": "prop",
+        "prop": "noteCard",
+        "data": {
+         "title": "ASLI SABAK",
+         "items": [
+          "THAKAN MEIN",
+          "DRIVE MAT KARO"
+         ]
+        },
+        "x": 540,
+        "y": 980,
+        "scale": 0.82,
+        "at": 0.4,
+        "enter": "drop",
+        "idle": "none",
+        "depth": 0.8,
+        "flip": false
+       }
+      ],
+      "labels": [],
+      "particles": "none",
+      "narration": "असली डर, नींद में गाड़ी चलाना है। थके हो, तो रुको और आराम करो।",
+      "caption": "Asli darr neend mein gaadi chalana hai. Thake ho, to ruko aur aaram karo.",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-highway-2.jpg",
+        "credit": "Ville Hyvönen / CC BY-SA 2.0 / Wikimedia Commons",
+        "focus": [
+         0.6,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night"
+     },
+     {
+      "id": "ask",
+      "seconds": 10,
+      "location": "TAPE #14",
+      "fig": "REC 5/5",
+      "sky": [
+       "#0A0C14",
+       "#22202E"
+      ],
+      "tone": "light",
+      "headlines": [
+       {
+        "at": 0,
+        "lines": [
+         {
+          "text": "SACH YA"
+         },
+         {
+          "text": "AFWAAH?",
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "layers": [],
+      "labels": [],
+      "particles": "none",
+      "narration": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, एक नई टेप। फॉलो करो, मिस मत करना।",
+      "caption": "",
+      "camera": "still",
+      "sfx": [],
+      "photos": [
+       {
+        "src": "commons/horror-highway-1.jpg",
+        "credit": "Aryadip Dey13 / CC BY-SA 4.0 / Wikimedia Commons",
+        "focus": [
+         0.65,
+         0.5
+        ],
+        "representative": true
+       }
+      ],
+      "grade": "night",
+      "dim": 0.1
+     }
+    ],
+    "ask": {
+     "question": "SACH YA AFWAAH?",
+     "options": [
+      "A: SACH",
+      "B: AFWAAH"
+     ],
+     "voiceQuestion": "आपको क्या लगता है? सच, या अफ़वाह?",
+     "cta": "COMMENT KARO: A YA B 👇",
+     "ctaSub": "KAL RAAT 9:30 — NAYI TAPE",
+     "voiceCta": "कल रात साढ़े नौ बजे, एक नई टेप। फॉलो करो, मिस मत करना।",
+     "handle": "@IndianHorrorTapes",
+     "questionSeconds": 4,
+     "ctaSeconds": 5.5
+    },
+    "finish": "vhs",
+    "stamp": "TAPE 14 · 02:00 AM",
+    "style": "thermal-cam"
+   },
+   "voice": [
+    {
+     "file": "scene-1.wav",
+     "text": "ये एक कहानी है। हाईवे, रात दो बजे, और एक ढाबा, जो दिन में कभी दिखता ही नहीं।"
+    },
+    {
+     "file": "scene-2.wav",
+     "text": "ट्रक ड्राइवरों के बीच ये कहानी चलती है। लंबे सफ़र में, थकान और नींद के बीच, सड़क किनारे एक जलता हुआ बोर्ड।"
+    },
+    {
+     "file": "scene-3.wav",
+     "text": "कहानी में, ड्राइवर रुकता है, गरम चाय पीता है। सुबह लौटकर देखता है, तो वहाँ सिर्फ़ टूटी दीवारें हैं, और बीस साल पुराना एक बोर्ड।"
+    },
+    {
+     "file": "scene-4.wav",
+     "text": "असली डर, नींद में गाड़ी चलाना है। थके हो, तो रुको और आराम करो।"
+    },
+    {
+     "file": "scene-5.wav",
+     "text": "आपको क्या लगता है? सच, या अफ़वाह? कमेंट में लिखो। कल रात साढ़े नौ बजे, एक नई टेप। फॉलो करो, मिस मत करना।"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "date": "2026-12-02",
+   "slot": 0,
+   "publishAt": "2026-12-02T16:00:00.000Z",
+   "error": "Horror Tape #15 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 16,
+   "date": "2026-12-03",
+   "slot": 0,
+   "publishAt": "2026-12-03T16:00:00.000Z",
+   "error": "Horror Tape #16 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 17,
+   "date": "2026-12-04",
+   "slot": 0,
+   "publishAt": "2026-12-04T16:00:00.000Z",
+   "error": "Horror Tape #17 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 18,
+   "date": "2026-12-05",
+   "slot": 0,
+   "publishAt": "2026-12-05T16:00:00.000Z",
+   "error": "Horror Tape #18 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 19,
+   "date": "2026-12-06",
+   "slot": 0,
+   "publishAt": "2026-12-06T16:00:00.000Z",
+   "error": "Horror Tape #19 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 20,
+   "date": "2026-12-07",
+   "slot": 0,
+   "publishAt": "2026-12-07T16:00:00.000Z",
+   "error": "Horror Tape #20 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 21,
+   "date": "2026-12-08",
+   "slot": 0,
+   "publishAt": "2026-12-08T16:00:00.000Z",
+   "error": "Horror Tape #21 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 22,
+   "date": "2026-12-09",
+   "slot": 0,
+   "publishAt": "2026-12-09T16:00:00.000Z",
+   "error": "Horror Tape #22 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 23,
+   "date": "2026-12-10",
+   "slot": 0,
+   "publishAt": "2026-12-10T16:00:00.000Z",
+   "error": "Horror Tape #23 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 24,
+   "date": "2026-12-11",
+   "slot": 0,
+   "publishAt": "2026-12-11T16:00:00.000Z",
+   "error": "Horror Tape #24 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 25,
+   "date": "2026-12-12",
+   "slot": 0,
+   "publishAt": "2026-12-12T16:00:00.000Z",
+   "error": "Horror Tape #25 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 26,
+   "date": "2026-12-13",
+   "slot": 0,
+   "publishAt": "2026-12-13T16:00:00.000Z",
+   "error": "Horror Tape #26 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 27,
+   "date": "2026-12-14",
+   "slot": 0,
+   "publishAt": "2026-12-14T16:00:00.000Z",
+   "error": "Horror Tape #27 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 28,
+   "date": "2026-12-15",
+   "slot": 0,
+   "publishAt": "2026-12-15T16:00:00.000Z",
+   "error": "Horror Tape #28 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 29,
+   "date": "2026-12-16",
+   "slot": 0,
+   "publishAt": "2026-12-16T16:00:00.000Z",
+   "error": "Horror Tape #29 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 30,
+   "date": "2026-12-17",
+   "slot": 0,
+   "publishAt": "2026-12-17T16:00:00.000Z",
+   "error": "Horror Tape #30 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 31,
+   "date": "2026-12-18",
+   "slot": 0,
+   "publishAt": "2026-12-18T16:00:00.000Z",
+   "error": "Horror Tape #31 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 32,
+   "date": "2026-12-19",
+   "slot": 0,
+   "publishAt": "2026-12-19T16:00:00.000Z",
+   "error": "Horror Tape #32 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 33,
+   "date": "2026-12-20",
+   "slot": 0,
+   "publishAt": "2026-12-20T16:00:00.000Z",
+   "error": "Horror Tape #33 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 34,
+   "date": "2026-12-21",
+   "slot": 0,
+   "publishAt": "2026-12-21T16:00:00.000Z",
+   "error": "Horror Tape #34 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 35,
+   "date": "2026-12-22",
+   "slot": 0,
+   "publishAt": "2026-12-22T16:00:00.000Z",
+   "error": "Horror Tape #35 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 36,
+   "date": "2026-12-23",
+   "slot": 0,
+   "publishAt": "2026-12-23T16:00:00.000Z",
+   "error": "Horror Tape #36 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 37,
+   "date": "2026-12-24",
+   "slot": 0,
+   "publishAt": "2026-12-24T16:00:00.000Z",
+   "error": "Horror Tape #37 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 38,
+   "date": "2026-12-25",
+   "slot": 0,
+   "publishAt": "2026-12-25T16:00:00.000Z",
+   "error": "Horror Tape #38 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 39,
+   "date": "2026-12-26",
+   "slot": 0,
+   "publishAt": "2026-12-26T16:00:00.000Z",
+   "error": "Horror Tape #39 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 40,
+   "date": "2026-12-27",
+   "slot": 0,
+   "publishAt": "2026-12-27T16:00:00.000Z",
+   "error": "Horror Tape #40 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 41,
+   "date": "2026-12-28",
+   "slot": 0,
+   "publishAt": "2026-12-28T16:00:00.000Z",
+   "error": "Horror Tape #41 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 42,
+   "date": "2026-12-29",
+   "slot": 0,
+   "publishAt": "2026-12-29T16:00:00.000Z",
+   "error": "Horror Tape #42 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 43,
+   "date": "2026-12-30",
+   "slot": 0,
+   "publishAt": "2026-12-30T16:00:00.000Z",
+   "error": "Horror Tape #43 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 44,
+   "date": "2026-12-31",
+   "slot": 0,
+   "publishAt": "2026-12-31T16:00:00.000Z",
+   "error": "Horror Tape #44 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 45,
+   "date": "2027-01-01",
+   "slot": 0,
+   "publishAt": "2027-01-01T16:00:00.000Z",
+   "error": "Horror Tape #45 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 46,
+   "date": "2027-01-02",
+   "slot": 0,
+   "publishAt": "2027-01-02T16:00:00.000Z",
+   "error": "Horror Tape #46 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 47,
+   "date": "2027-01-03",
+   "slot": 0,
+   "publishAt": "2027-01-03T16:00:00.000Z",
+   "error": "Horror Tape #47 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 48,
+   "date": "2027-01-04",
+   "slot": 0,
+   "publishAt": "2027-01-04T16:00:00.000Z",
+   "error": "Horror Tape #48 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 49,
+   "date": "2027-01-05",
+   "slot": 0,
+   "publishAt": "2027-01-05T16:00:00.000Z",
+   "error": "Horror Tape #49 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 50,
+   "date": "2027-01-06",
+   "slot": 0,
+   "publishAt": "2027-01-06T16:00:00.000Z",
+   "error": "Horror Tape #50 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 51,
+   "date": "2027-01-07",
+   "slot": 0,
+   "publishAt": "2027-01-07T16:00:00.000Z",
+   "error": "Horror Tape #51 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 52,
+   "date": "2027-01-08",
+   "slot": 0,
+   "publishAt": "2027-01-08T16:00:00.000Z",
+   "error": "Horror Tape #52 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 53,
+   "date": "2027-01-09",
+   "slot": 0,
+   "publishAt": "2027-01-09T16:00:00.000Z",
+   "error": "Horror Tape #53 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 54,
+   "date": "2027-01-10",
+   "slot": 0,
+   "publishAt": "2027-01-10T16:00:00.000Z",
+   "error": "Horror Tape #54 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 55,
+   "date": "2027-01-11",
+   "slot": 0,
+   "publishAt": "2027-01-11T16:00:00.000Z",
+   "error": "Horror Tape #55 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 56,
+   "date": "2027-01-12",
+   "slot": 0,
+   "publishAt": "2027-01-12T16:00:00.000Z",
+   "error": "Horror Tape #56 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 57,
+   "date": "2027-01-13",
+   "slot": 0,
+   "publishAt": "2027-01-13T16:00:00.000Z",
+   "error": "Horror Tape #57 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 58,
+   "date": "2027-01-14",
+   "slot": 0,
+   "publishAt": "2027-01-14T16:00:00.000Z",
+   "error": "Horror Tape #58 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 59,
+   "date": "2027-01-15",
+   "slot": 0,
+   "publishAt": "2027-01-15T16:00:00.000Z",
+   "error": "Horror Tape #59 is not written yet in content/indian-horror-tapes/tapes.ts"
+  },
+  {
+   "n": 60,
+   "date": "2027-01-16",
+   "slot": 0,
+   "publishAt": "2027-01-16T16:00:00.000Z",
+   "error": "Horror Tape #60 is not written yet in content/indian-horror-tapes/tapes.ts"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+node_modules/
+output/
+# fonts and sfx are copied from the private video-core package; only the CC-licensed Commons photos are committed
+public/*
+!public/commons/
